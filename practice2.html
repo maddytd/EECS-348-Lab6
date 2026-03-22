@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practice 2 - CSS Font Control</title>
+</head>
+<body>
+    <h1>CSS Font Control</h1>
+
+    <div id="myParagraph" style="border-style: solid; border-width: 2px; padding: 15px; width: 500px;">
+        Cats are undeniably one of the cutest creatures on the planet. 
+        Their soft fur, tiny paws, and big curious eyes make them impossible 
+        to resist. Whether they are curled up napping in a sunbeam or 
+        playfully chasing a toy, cats have a unique charm that melts hearts 
+        everywhere. It is no wonder that cats are one of the most popular 
+        pets in the world!
+    </div>
+
+    <br>
+    <label>Text Color (RGB): </label>
+    <input type="text" id="textR" placeholder="R" style="width:40px">
+    <input type="text" id="textG" placeholder="G" style="width:40px">
+    <input type="text" id="textB" placeholder="B" style="width:40px">
+    <button onclick="changeTextColor()">Apply Text Color</button>
+
+    <br><br>
+    <label>Border Color (RGB): </label>
+    <input type="text" id="borderR" placeholder="R" style="width:40px">
+    <input type="text" id="borderG" placeholder="G" style="width:40px">
+    <input type="text" id="borderB" placeholder="B" style="width:40px">
+    <button onclick="changeBorderColor()">Apply Border Color</button>
+
+    <br><br>
+    <label>Border Width (px): </label>
+    <input type="text" id="borderWidth" placeholder="e.g. 5">
+    <button onclick="changeBorderWidth()">Apply Border Width</button>
+
+    <script>
+        function changeTextColor() {
+            var r = document.getElementById("textR").value;
+            var g = document.getElementById("textG").value;
+            var b = document.getElementById("textB").value;
+            document.getElementById("myParagraph").style.color = "rgb(" + r + "," + g + "," + b + ")";
+        }
+
+        function changeBorderColor() {
+            var r = document.getElementById("borderR").value;
+            var g = document.getElementById("borderG").value;
+            var b = document.getElementById("borderB").value;
+            document.getElementById("myParagraph").style.borderColor = "rgb(" + r + "," + g + "," + b + ")";
+        }
+
+        function changeBorderWidth() {
+            var w = document.getElementById("borderWidth").value;
+            document.getElementById("myParagraph").style.borderWidth = w + "px";
+        }
+    </script>
+</body>
+</html>
